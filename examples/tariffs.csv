@@ -1,0 +1,6 @@
+service,max_weight_grams,cost_cents
+standard,500,350
+standard,1000,500
+standard,1500,720
+express,500,620
+express,1000,900

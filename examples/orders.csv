@@ -1,0 +1,10 @@
+order_id,ship_to_key,service,weight_grams,solo
+A-01,customer-A,standard,600,false
+A-02,customer-A,standard,500,false
+A-03,customer-A,standard,300,false
+A-04,customer-A,standard,200,false
+A-05,customer-A,standard,200,false
+A-06,customer-A,standard,200,false
+A-07,customer-A,standard,400,true
+A-08,customer-A,express,300,false
+B-01,customer-B,standard,450,false
